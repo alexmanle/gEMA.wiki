@@ -1,17 +1,15 @@
-## gEMA Wiki Page
-
-### Overview
+## Overview
 
 gEMA (**g**em5 **E**xternal **M**odules **A**PI) is a flexible and powerful API designed to allow external programs to integrate and manage gem5 simulations. Building upon the gem5 standard library, it simplifies the configuration, execution, and management of simulations by providing an easy-to-use standard HTTP interface. Through various endpoints, gEMA allows external programs to interact with gem5 to  retrieve configuration options, configure simulation parameters, start simulations, and more.
 
-### Features
+## Features
 
 - **Configuration Management**: Retrieve available configuration options and save user-defined configurations.
 - **Simulation Management**: Run simulations based on predefined configurations and manage simulation processes.
 - **HTTP Interface**: Interact with gEMA using standard HTTP methods, making it easy to integrate with other tools and systems.
 - **Backend Management**: Stop the gEMA server remotely.
 
-### Installation
+## Installation
 
 1. **Clone the Repository**:
    ```bash
