@@ -9,7 +9,7 @@ if __name__ == "__m5_main__":
     app = gEMA(port=8080)
     app.run()
 ```
-See [host.py](https://github.com/amanley97/gEMA/blob/dev/example/host.py) for a more comprehensive example.
+See [host.py](https://github.com/amanley97/gEMA/blob/main/example/host.py) for a more comprehensive example.
 ### Usage
 ```bash
 build/ALL/gem5.opt host.py
@@ -53,7 +53,7 @@ if __name__ == "__main__":
         response = get_config(base_url)
         print(response)
 ```
-See [client.py](https://github.com/amanley97/gEMA/blob/dev/example/client.py) for a more comprehensive example.
+See [client.py](https://github.com/amanley97/gEMA/blob/main/example/client.py) for a more comprehensive example.
 ### Usage
 ```bash
 python3 client.py
