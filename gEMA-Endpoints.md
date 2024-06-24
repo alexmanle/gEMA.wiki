@@ -21,8 +21,55 @@ Returns a list of available configuration options.
 **Response**:
 ```json
 {
-
-}
+    "SimpleBoard": {
+        "board": "clk_freq",
+        "memory": [
+            "DIMM_DDR5_4400",
+            "DIMM_DDR5_6400",
+            "DIMM_DDR5_8400",
+            "SingleChannelDDR3_1600",
+            "SingleChannelDDR3_2133",
+            "SingleChannelDDR4_2400",
+            "SingleChannelHBM",
+            "SingleChannelLPDDR3_1600",
+            "DualChannelDDR3_1600",
+            "DualChannelDDR3_2133",
+            "DualChannelDDR4_2400",
+            "DualChannelLPDDR3_1600"
+        ],
+        "processor": [
+            "o3",
+            "atomic",
+            "minor",
+            "timing",
+            "kvm"
+        ],
+        "cache_hierarchy": {
+            "NoCache": [
+                "membus"
+            ],
+            "PrivateL1SharedL2CacheHierarchy": [
+                "l1d_size",
+                "l1i_size",
+                "l2_size",
+                "l1d_assoc",
+                "l1i_assoc",
+                "l2_assoc",
+                "membus"
+            ],
+            "PrivateL1PrivateL2CacheHierarchy": [
+                "l1d_size",
+                "l1i_size",
+                "l2_size",
+                "membus"
+            ],
+            "PrivateL1CacheHierarchy": [
+                "l1d_size",
+                "l1i_size",
+                "membus"
+            ]
+        }
+    },
 ```
 
 ### /simulation/saved
