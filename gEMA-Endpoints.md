@@ -1,4 +1,4 @@
-### /help
+## /help
 ```GET http://localhost:{port}/help``` \
 Returns a list of available endpoints and their descriptions.
 
@@ -14,7 +14,7 @@ Returns a list of available endpoints and their descriptions.
 }
 ```
 
-### /config/options
+## /config/options
 ```GET http://localhost:{port}/config/options``` \
 Returns a list of available configuration options.
 
@@ -72,7 +72,7 @@ Returns a list of available configuration options.
     },
 ```
 
-### /simulation/saved
+## /simulation/saved
 ```GET http://localhost:{port}/simulation/saved``` \
 Return a list of all generated configurations and simulations.
 
@@ -121,7 +121,7 @@ Return a list of all generated configurations and simulations.
 }
 ```
 
-### /simulation/{config_id}/configure
+## /simulation/{config_id}/configure
 ```PUT http://localhost:{port}/simulation/{config_id}/configure``` \
 Saves a provided configuration to a corresponding configuration id.
 See example configurations [here](https://https://github.com/amanley97/gEMA/https://github.com/amanley97/gEMA/tree/dev/example/configs).
@@ -133,7 +133,7 @@ See example configurations [here](https://https://github.com/amanley97/gEMA/http
 }
 ```
 
-### /simulation/{config_id}/run
+## /simulation/{config_id}/run
 ```PUT http://localhost:{port}/simulation/{config_id}/run``` \
 Runs a simulation using the corresponding configuration id.
 
@@ -144,7 +144,7 @@ Runs a simulation using the corresponding configuration id.
 }
 ```
 
-### /shutdown
+## /shutdown
 ```PUT http://localhost:{port}/shutdown``` \
 Remotely terminates the gEMA backend process.
 
