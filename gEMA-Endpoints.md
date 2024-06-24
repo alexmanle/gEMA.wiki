@@ -124,7 +124,7 @@ Return a list of all generated configurations and simulations.
 ## /simulation/{config_id}/configure
 ```PUT http://localhost:{port}/simulation/{config_id}/configure``` \
 Saves a provided configuration to a corresponding configuration id.
-See example configurations [here](https://https://github.com/amanley97/gEMA/https://github.com/amanley97/gEMA/tree/dev/example/configs).
+See example configurations [here](https://github.com/amanley97/gEMA/tree/main/example/configs).
 
 **Response**:
 ```json
